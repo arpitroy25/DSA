@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/arpitroy25/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/arpitroy25/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/arpitroy25/DSA/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/arpitroy25/DSA/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/arpitroy25/DSA/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/arpitroy25/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/arpitroy25/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/arpitroy25/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/arpitroy25/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/arpitroy25/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/arpitroy25/DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/arpitroy25/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/arpitroy25/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/arpitroy25/DSA/tree/master/0856-score-of-parentheses) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/arpitroy25/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/arpitroy25/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/arpitroy25/DSA/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/arpitroy25/DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/arpitroy25/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/arpitroy25/DSA/tree/master/0525-contiguous-array) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/arpitroy25/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
